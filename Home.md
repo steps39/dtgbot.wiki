@@ -1,7 +1,10 @@
 # DTGBOT Telegram Bot for Domoticz
 
-This branch is the version of DTGBOT with much more errorchecking to increase stability and logging.<br>
-It combines the Menus at the Bottom and the Inline Menu versions.<br>
+This is the Wiki for the new v2.0 version release soon.
+Information about the current Master can be found on the main github page.<br>
+
+The new v2 version of DTGBOT has much more errorchecking to increase stability and logging.<br>
+It combines the Telegram Menus versions at the Bottom and the Inline.<br>
 It now uses standard ssl and LUA install packages in stead of the previous compiled usr versions.<br>
 Works much more stable and installs on the new Debian version. 
 
@@ -29,5 +32,5 @@ Works much more stable and installs on the new Debian version.
 
 ## DTGMenu screenshots:
 
-  ![Alt text](/img/Menu1.jpg?raw=true "DTGMenu")
-  ![Alt text](/img/Menu2.jpg?raw=true "DTGMenu")
+  ![Alt text](/steps39/dtgbot/blob/master/img/Menu1.jpg?raw=true "DTGMenu")
+  ![Alt text](/steps39/dtgbot/blob/master/img/Menu2.jpg?raw=true "DTGMenu")
