@@ -1,7 +1,8 @@
 # DTGBOT Telegram Bot for Domoticz
 
-**This is the Wiki for the new v2.0 version which will be released soon.**
-Information about the current Master can be found on the main github page.
+**This is the Wiki for the new v2.0 version which will be released soon.**  
+Information about the current Master can be found on [the main github page.](/steps39/dtgbot)
+
 
 The new v2 version of DTGBOT has much more errorchecking with increased stability and logging:
 
@@ -19,29 +20,18 @@ The new v2 version of DTGBOT has much more errorchecking with increased stabilit
    1. It now uses standard ssl and LUA install packages in stead of the previous compiled usr versions. 
    1. The service now runs from systemd as well.
 
-## Setup
+## DTGBOT Details
 
-### Debian & Ubuntu
+  * [Setup instructions](setup)
+  * [How DTGBOT works](dtgbot)
+  * [DTGBOT Menu details](dtgmenu)
 
-   1. LUA:  sudo apt install lua5.2
-   1. JSON: sudo apt install lua-json
-   1. HTTP: sudo apt install lua-socket
-   1. HTTPS: sudo apt install lua-sec
+## DTGBOT screenshots:
 
-### Windows
-
-   1. JSON: download **dkjson.lua** from http://dkolf.de/src/dkjson-lua.fsl/home and rename it to **json.lua**
-   1. HTTPS: ??
-
-### Service setup for DTGBOT
-
-   1. Edit systemd-dtgbot.sh:
-      * Fill the proper info in the different fields
-   1. copy dtgbot.service to /etc/systemd/system/dtgbot.service
-   1. enable the service:sudo systemctl enable dtgbot
-   1. start the service: sudo systemctl start dtgbot
+![Alt text](images/Tgrc-help.png?raw=true "")
+![Alt text](images/Tgrc-systemstatus.png?raw=true "")
 
 ## DTGMenu screenshots:
 
-  ![Alt text](/steps39/dtgbot/blob/master/img/Menu1.jpg?raw=true "DTGMenu")
-  ![Alt text](/steps39/dtgbot/blob/master/img/Menu2.jpg?raw=true "DTGMenu")
+  ![Alt text](images/menu1.jpg?raw=true "DTGMenu")
+  ![Alt text](images/menu2.jpg?raw=true "DTGMenu")
