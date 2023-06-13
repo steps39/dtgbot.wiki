@@ -20,18 +20,17 @@ The new v2 version of DTGBOT has much more errorchecking with increased stabilit
    1. It now uses standard ssl and LUA install packages in stead of the previous compiled usr versions. 
    1. The service now runs from systemd as well.
 
-## DTGBOT Details
-
+## DTGBOT Setup
   * [Setup instructions](setup)
-  * [How DTGBOT works](dtgbot)
-  * [DTGBOT Menu details](dtgmenu)
 
 ## DTGBOT screenshots:
+  * [How DTGBOT works](dtgbot)
 
 ![Alt text](images/Tgrc-help.png?raw=true "")
 ![Alt text](images/Tgrc-systemstatus.png?raw=true "")
 
 ## DTGMenu screenshots:
+  * [DTGBOT Menu details](dtgmenu)
 
   ![Alt text](images/menu1.jpg?raw=true "DTGMenu")
   ![Alt text](images/menu2.jpg?raw=true "DTGMenu")
