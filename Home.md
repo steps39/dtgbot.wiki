@@ -23,13 +23,13 @@ The new v2 version of DTGBOT has much more errorchecking with increased stabilit
 ## DTGBOT Setup
   * [Setup instructions](setup)
 
-## DTGBOT screenshots:
+## DTGBOT basics
   * [How DTGBOT works](dtgbot)
 
 ![Alt text](images/Tgrc-help.png?raw=true "")
 ![Alt text](images/Tgrc-systemstatus.png?raw=true "")
 
-## DTGMenu screenshots:
+## DTGMenu basics
   * [DTGBOT Menu details](dtgmenu)
 
   ![Alt text](images/menu1.jpg?raw=true "DTGMenu")
